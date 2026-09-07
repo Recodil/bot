@@ -1,5 +1,6 @@
-v3.1
-- Tickets system now is fully released;
-- Making AI filters having more strict and harsh pattern (of answering and infiltrating trash);
+v0.5
+- Changed AI model to qwen 3.8. Should work better.
+- Still making mobile apps.
+- That's all. I'm tired.
 
 
