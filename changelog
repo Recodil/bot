@@ -1,6 +1,5 @@
-v0.5
-- Changed AI model to qwen 3.8. Should work better.
-- Still making mobile apps.
-- That's all. I'm tired.
+v0.6 (BETA)
+- Reworked saving tickets. Now it sends as .zip file, instead of saving into database. For more info - ping me, and I'll tell.
+- Found one solution to save videos and photos: it saves, but if video is bigger than 100MiB - hosting cuts off server due to "misusing resources for bad intentions". Instead, I found one risky and unstable hosting. It's new and was not checked, kinda questionable.
 
 
